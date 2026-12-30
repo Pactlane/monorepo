@@ -73,6 +73,23 @@
         "typescript": "^6.0.2",
       },
     },
+    "examples/own-agent-framework": {
+      "name": "@pactlane/example-own-agent-framework",
+      "version": "0.0.1",
+      "dependencies": {
+        "@pactlane/core": "workspace:*",
+        "@pactlane/discovery": "workspace:*",
+        "@pactlane/negotiation": "workspace:*",
+        "@pactlane/sdk": "workspace:*",
+        "@pactlane/storage-0g": "workspace:*",
+        "@pactlane/test-utils": "workspace:*",
+      },
+      "devDependencies": {
+        "@pactlane/config": "workspace:*",
+        "@types/bun": "latest",
+        "typescript": "^6.0.2",
+      },
+    },
     "packages/compute-0g": {
       "name": "@pactlane/compute-0g",
       "version": "0.0.1",
@@ -548,6 +565,8 @@
     "@pactlane/evaluation": ["@pactlane/evaluation@workspace:packages/evaluation"],
 
     "@pactlane/example-hello-commerce": ["@pactlane/example-hello-commerce@workspace:examples/hello-commerce"],
+
+    "@pactlane/example-own-agent-framework": ["@pactlane/example-own-agent-framework@workspace:examples/own-agent-framework"],
 
     "@pactlane/negotiation": ["@pactlane/negotiation@workspace:packages/negotiation"],
 
